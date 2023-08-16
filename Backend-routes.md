@@ -1,4 +1,4 @@
-### Noiseframe uses the following routes to connect to the server:
+_Noiseframe uses the following routes to connect to the server:_
 
 ## Authentication
 * Users can sign up.
