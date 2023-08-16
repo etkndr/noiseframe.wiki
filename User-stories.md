@@ -90,7 +90,7 @@
     * I can upload samples if using the sampler instrument.
     * I can name my new instrument.
 
-## Viewing instruments
+### Viewing instruments
 
 * As a logged in user, I want to be able to view all instruments that I have created and saved.
   * When I'm on the `/songs/:id` page and pick an instrument for a track:
