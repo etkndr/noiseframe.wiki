@@ -1,1 +1,1 @@
-![Screen Shot 2023-08-15 at 11 16 25 PM](https://github.com/etkndr/noiseframe/assets/103692901/a78cef8b-a2fb-440e-b04b-741dd12f3bde)
+![Screen Shot 2023-08-15 at 11 17 54 PM](https://github.com/etkndr/noiseframe/assets/103692901/7708accc-9e8b-441a-955d-279a20432522)
