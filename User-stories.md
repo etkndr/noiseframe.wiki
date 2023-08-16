@@ -49,7 +49,7 @@
 ### Viewing songs
 
 * As a logged in user, I want to be able to view all songs that I have created and saved.
-  * When I'm on the `/songs` page:
+  * When I'm on the `/profile` page:
     * I can view a list of all my songs ordered by most recently saved.
 
 * As a logged in user, I want to be able to select a song to play or edit by clicking on it.
@@ -93,7 +93,7 @@
 ### Viewing instruments
 
 * As a logged in user, I want to be able to view all instruments that I have created and saved.
-  * When I'm on the `/songs/:id` page and pick an instrument for a track:
+  * When I'm on the `/profile` page or `/songs/:id` page and pick an instrument for a track:
     * I can view a list of all my instruments ordered by most recently saved, with "Edit" and "Delete" buttons next to the name of each instrument.
 
 * As a logged in user, I want to be able to select an instrument to edit by clicking on it.
