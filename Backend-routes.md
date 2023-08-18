@@ -20,8 +20,20 @@ _Noiseframe uses the following routes to connect to the server:_
 * Users can delete a song.
   * `DELETE /api/songs/:id`
 
+## Tracks
+* Users can view all tracks for a song they have created.
+  * `GET /api/tracks`
+* Users can view/edit a track by id.
+  * `GET /api/tracks/:id`
+* Users can create a new track.
+  * `POST /api/tracks/`
+* Users can save changes to a track.
+  * `PUT /api/tracks/:id`
+* Users can delete a track.
+  * `DELETE /api/tracks/:id`
+
 ## Instruments
-* Users can view all instruments they have made.
+* Users can view all instruments they have created.
   * `GET /api/currUser/instruments`
 * Users can view/edit an instrument by id.
   * `GET /api/instruments/:id`
