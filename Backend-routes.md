@@ -42,4 +42,4 @@ _Noiseframe uses the following routes to connect to the server:_
 * Users can save changes to an instrument.
   * `PUT /api/instruments/:id`
 * Users can delete an instrument.
-  * `DELETE /api/instruments/:id
+  * `DELETE /api/instruments/:id`
