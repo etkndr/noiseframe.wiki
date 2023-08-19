@@ -10,7 +10,7 @@ _Noiseframe uses the following routes to connect to the server:_
 
 ## Songs
 * Users can view all songs they have created.
-  * `GET /api/currUser/songs`
+  * `GET /api/songs`
 * Users can view/edit a song by id.
   * `GET /api/songs/:id`
 * Users can create a new song.
@@ -34,7 +34,7 @@ _Noiseframe uses the following routes to connect to the server:_
 
 ## Instruments
 * Users can view all instruments they have created.
-  * `GET /api/currUser/instruments`
+  * `GET /api/instruments`
 * Users can view/edit an instrument by id.
   * `GET /api/instruments/:id`
 * Users can create a new instrument.
